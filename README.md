@@ -22,6 +22,8 @@ Orchestrate multiple AI models—such as an **Architect**, **Full-Stack Engineer
 - **MCP Connectors (`Stdio` & `Streamable HTTP`)**: Standard JSON-RPC 2.0 MCP client with one-click `mcp.json` paste import, live tool discovery, and approval-gated `mcp_call` execution for all AI members.
 - **Embedded Chromium AI Browser**: Persistent right-side / wide-split Chromium `<webview>` with URL bar, localhost bookmarks, DevTools, one-click capture-to-chat, and 6 AI browser tools (`browser_open`, `browser_snapshot`, `browser_click`, `browser_type`, `browser_eval`, `browser_screenshot`).
 - **Antigravity-Style Plugins & Skills**: Unified plugin bundles combining `SKILL.md` skills, custom `/` slash commands, global rules, and bundled MCP servers, with 3 built-in starter plugins (`/audit`, `/qa`, `/arch`, `/changelog`), local folder import, and quick custom plugin creation.
+- **Safe AI Relay Scheduler & Anti-Rate-Limit Protection**: Prose `@mentions` inside AI replies never accidentally trigger teammates; AI-to-AI handoffs require an explicit `funchat-handoff` block with task deduplication, configurable hop budget (`0`–`5`, default `3`), per-subscription serial FIFO execution queues (zero same-account burst concurrency), and automatic `429` / quota-exhausted cooldown circuit breakers.
+- **Full Right-Click Context Menus**: Theme-matched frosted-acrylic right-click menus across chat message bubbles (reply, copy text/selection/code block, `@mention`, pin, recall/delete), all `<input>`/`<textarea>` fields (native Undo/Redo/Cut/Copy/Paste/Select All/Clear), sidebar groups, and workspace files, plus native Chromium right-click menus inside the Embedded Browser.
 - **Built-in Software Update Checker**: Silent startup check + `FUN Chat → Check for Updates` connected to the dedicated public release channel (`guosixiang/fun-chat-releases`), with in-place installer upgrades that preserve all local chats and SQLite data.
 - **Per-Agent 6-Permission Sandbox & Approval Hub**: Configure `Read / Create / Edit / Delete / Exec / Outside Workspace` independently for every AI member, backed by 3 global approval presets (`Strict` / `Balanced` / `Auto`), terminal command Allowlist & Denylist, and permanent OS/credential path hard blocks.
 - **One-Click File Rewind (Undo)**: Automatic pre-mutation file snapshots saved to SQLite before every `create_file`, `edit_file`, or `delete_path`, with instant one-click restore in the Inspector's **Tools** log.
@@ -36,7 +38,7 @@ Orchestrate multiple AI models—such as an **Architect**, **Full-Stack Engineer
 
 #### Option 1: Install via Windows Setup (Recommended)
 
-1. Download **`FUN-Chat-Setup-1.1.0.exe`** from the public releases channel (`guosixiang/fun-chat-releases`).
+1. Download **`FUN-Chat-Setup-1.1.1.exe`** from the public releases channel (`guosixiang/fun-chat-releases`).
 2. Run the installer wizard (custom install directory, Desktop & Start Menu shortcuts; uninstalling preserves your local user data by default).
 3. Launch **FUN Chat**—the embedded local server starts automatically in ~1 second and minimizes cleanly to the system tray.
 
@@ -62,8 +64,8 @@ npm --prefix desktop install
 npm --prefix desktop run dist
 ```
 
-Build outputs are generated under `desktop/release-v1.1.0/`:
-- `FUN-Chat-Setup-1.1.0.exe`: Standard Windows NSIS installer
+Build outputs are generated under `desktop/release-v1.1.1/`:
+- `FUN-Chat-Setup-1.1.1.exe`: Standard Windows NSIS installer
 - `win-unpacked/FUN Chat.exe`: Portable unpacked directory build
 
 ---
@@ -236,6 +238,8 @@ FUN Chat 将「多角色 AI 群聊协作」与「受控本地代码工作区 IDE
 - **MCP 连接器（`Stdio` + `Streamable HTTP`）**：原生 JSON-RPC 2.0 MCP 客户端，支持一键粘贴标准 `mcp.json` 导入、在线拉取工具清单，所有 AI 成员均可通过受控审批网关调用 `mcp_call`。
 - **内置 Chromium AI 浏览器**：右侧 / 宽屏分栏持久化真实 Chromium `<webview>`（支持 `localhost` 快捷预览、DevTools、一键截图发到群聊），并向 AI 开放 6 项受控浏览器工具（`browser_open` / `snapshot` / `click` / `type` / `eval` / `screenshot`）。
 - **Antigravity 风格插件与技能系统**：单插件包统一整合 `SKILL.md` 技能、自定义 `/` 斜杠命令、协作规则与随包 MCP 服务；内置 3 套官方开箱插件（`/audit`、`/qa`、`/arch`、`/changelog`），支持本地目录一键导入与可视化新建插件。
+- **防风控安全调度器（Safe Relay Scheduler）**：切断 AI 正文 `@` 误唤醒，仅允许显式 `funchat-handoff` 结构化交接（带任务去重 + `0~5` 次可配置接力预算，超限自动暂停等待管理员确认）；同订阅驱动严格**串行排队执行**（零并发撞限流）；内置 `429` 限流与额度耗尽自动冷却熔断。
+- **全场景右键菜单体系**：消息气泡右键（引用回复、复制全文/选中文字/代码块、`@` 成员、置顶、撤回删除）、所有输入框右键（原生撤销/重做/剪切/复制/粘贴/全选/清空）、左侧群聊右键、工作区文件树右键，以及内置浏览器原生右键菜单（新标签打开链接、复制、检查元素）。
 - **内置版本更新检查**：启动静默检查 + 顶栏新版提示徽章 + `FUN Chat → 检查更新`（对接公开分发频道 `guosixiang/fun-chat-releases`），覆盖安装自动保留本地群聊与 SQLite 数据。
 - **细粒度工作区权限与安全网关**：每个 AI 成员独立配置 6 项权限（`读 / 建 / 改 / 删 / 终端命令 / 工作区外`），支持 3 档全局审批策略（严格审校 / 按成员权限 / 自动推进）、终端命令白/黑名单以及 OS/密钥目录永久硬拦截。
 - **一键文件回滚（Rewind）**：AI 每次修改、新建或删除文件前自动在本地 SQLite 留存快照，右侧 **工作区 → 工具记录** 支持一键撤销恢复。
@@ -252,7 +256,7 @@ FUN Chat 将「多角色 AI 群聊协作」与「受控本地代码工作区 IDE
 
 #### 方式一：直接安装使用（推荐）
 
-1. 前往公开分发频道（`guosixiang/fun-chat-releases`）**Releases** 下载最新正式版安装包 **`FUN-Chat-Setup-1.1.0.exe`**。
+1. 前往公开分发频道（`guosixiang/fun-chat-releases`）**Releases** 下载最新正式版安装包 **`FUN-Chat-Setup-1.1.1.exe`**。
 2. 双击按安装向导完成安装（支持自选安装目录、自动创建桌面与开始菜单快捷方式；卸载时默认保留本地数据目录）。
 3. 启动软件后即可直接打开内置工作台（自动启动本地后端服务并最小化驻留系统托盘）。
 
@@ -273,13 +277,13 @@ npm run dev
 npm run build
 npm run start
 
-# 4. 打包 Windows 桌面端（生成标准 NSIS 安装包 FUN-Chat-Setup-1.1.0.exe 与免安装目录版）
+# 4. 打包 Windows 桌面端（生成标准 NSIS 安装包 FUN-Chat-Setup-1.1.1.exe 与免安装目录版）
 npm --prefix desktop install
 npm --prefix desktop run dist
 ```
 
-打包产物输出在 `desktop/release-v1.1.0/` 下：
-- `FUN-Chat-Setup-1.1.0.exe`：标准 Windows 安装向导包
+打包产物输出在 `desktop/release-v1.1.1/` 下：
+- `FUN-Chat-Setup-1.1.1.exe`：标准 Windows 安装向导包
 - `win-unpacked/FUN Chat.exe`：免安装极速目录版
 
 ---
