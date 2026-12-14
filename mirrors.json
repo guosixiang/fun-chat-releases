@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-14",
+  "directOverrides": {},
+  "githubProxies": [
+    { "id": "ghfast", "name": "高速线路 A", "prefix": "https://ghfast.top/", "enabled": true },
+    { "id": "cdn-gh-proxy", "name": "高速线路 B", "prefix": "https://cdn.gh-proxy.org/", "enabled": true },
+    { "id": "gh-proxy", "name": "高速线路 C", "prefix": "https://gh-proxy.org/", "enabled": true },
+    { "id": "hk-gh-proxy", "name": "高速线路 D", "prefix": "https://hk.gh-proxy.org/", "enabled": true },
+    { "id": "ghfile", "name": "高速线路 E", "prefix": "https://ghfile.geekertao.top/", "enabled": true },
+    { "id": "wget-la", "name": "高速线路 F", "prefix": "https://wget.la/", "enabled": true }
+  ]
+}
