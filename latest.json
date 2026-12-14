@@ -1,13 +1,15 @@
 {
-  "version": "1.1.5",
-  "tag": "v1.1.5",
-  "releaseName": "FUN Chat v1.1.5",
-  "publishedAt": "2026-12-14T07:10:00Z",
-  "assetName": "FUN-Chat-Setup-1.1.5.exe",
-  "assetSize": 131939309,
-  "sha256": "130d39ede92bc14d7591da658ddd795e028fa40871e035a2e8eeeea739f11c9a",
-  "downloadUrl": "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.1.5/FUN-Chat-Setup-1.1.5.exe",
-  "releaseUrl": "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.1.5",
-  "directUrls": [],
-  "notes": "### 新增更新 / What's New\n- 全新单按钮软件内置自动更新：点击即可自动并发测速，挑选当前网络最快的国内高速线路\n- 新增跟随主题变化的应用内下载进度弹窗（实时进度、网速、预计剩余时间与后台静默下载）\n- 下载完成后点击进度条旁「重启并安装」，自动静默覆盖安装并重新启动，完整保留聊天记录与配置\n- 支持远程热更新镜像线路池（mirrors.json）与免翻墙版本检测（latest.json）\n\n### 修复与优化 / Bug Fixes\n- 彻底解决国内直连 GitHub 下载缓慢、半途签名过期导致 HTTP 403「无法下载 - 没有权限」的问题\n- 内置 PE 文件头与 SHA-256 完整性校验，断线或限速时自动切换备用线路并断点续传（HTTP Range）\n- 移除旧版跳转外部浏览器的多余下载按钮，统一为单按钮流式更新体验"
+    "assetName":  "FUN-Chat-Setup-1.2.0.exe",
+    "downloadUrl":  "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.2.0/FUN-Chat-Setup-1.2.0.exe",
+    "directUrls":  [
+
+                   ],
+    "version":  "1.2.0",
+    "notes":  "### 核心更新\n- 新增群聊工作模式（自由对话 / 办公交付 / 工程编程）：办公模式下撰写长文、试卷、报告默认输出本地文档卡片\n- 新增消息内嵌本地文件交付卡片（一键打开 Word/Excel/PDF 或定位文件夹）及右侧「本次产出」快捷区\n- 内置零依赖原生 Word (.docx)、Excel (.xlsx)、PDF 与 CSV 文档导出引擎\n- 新增群聊独立临时沙盒（@scratch），隔离临时辅助脚本，保持工作区整洁\n- 思考过程面板智能去重与 Markdown 排版，精简全站状态提示文案",
+    "releaseUrl":  "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.0",
+    "publishedAt":  "2026-12-14T09:25:58Z",
+    "assetSize":  131953510,
+    "tag":  "v1.2.0",
+    "sha256":  "8fefa60ab53ecb6e6b381205c2d2e109f786d0897255657ab17e879fe06e5101",
+    "releaseName":  "FUN Chat v1.2.0"
 }
