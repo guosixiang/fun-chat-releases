@@ -7,9 +7,9 @@
     "version":  "1.2.0",
     "notes":  "### 核心更新\n- 新增群聊工作模式（自由对话 / 办公交付 / 工程编程）：办公模式下撰写长文、试卷、报告默认输出本地文档卡片\n- 新增消息内嵌本地文件交付卡片（一键打开 Word/Excel/PDF 或定位文件夹）及右侧「本次产出」快捷区\n- 内置零依赖原生 Word (.docx)、Excel (.xlsx)、PDF 与 CSV 文档导出引擎\n- 新增群聊独立临时沙盒（@scratch），隔离临时辅助脚本，保持工作区整洁\n- 思考过程面板智能去重与 Markdown 排版，精简全站状态提示文案\n- 升级 Windows 原生无弹窗更新助手（原子握手 + SHA-256 校验）",
     "releaseUrl":  "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.0",
-    "publishedAt":  "2026-12-14T12:27:42Z",
-    "assetSize":  131958376,
+    "publishedAt":  "2026-12-14T12:45:48Z",
+    "assetSize":  131958513,
     "tag":  "v1.2.0",
-    "sha256":  "e9c8edc127aa118baff0c030d5ee80e0eb58ca2e95b30cf39847aee272bbae53",
+    "sha256":  "afdc140054cd575f536a0c7777da50daa7a3cbf24a6776adb2864d3f957bec70",
     "releaseName":  "FUN Chat v1.2.0"
 }
