@@ -1,15 +1,13 @@
 {
-    "assetName":  "FUN-Chat-Setup-1.2.0.exe",
-    "downloadUrl":  "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.2.0/FUN-Chat-Setup-1.2.0.exe",
-    "directUrls":  [
-
-                   ],
-    "version":  "1.2.0",
-    "notes":  "### 核心更新\n- 新增群聊工作模式（自由对话 / 办公交付 / 工程编程）：办公模式下撰写长文、试卷、报告默认输出本地文档卡片\n- 新增消息内嵌本地文件交付卡片（一键打开 Word/Excel/PDF 或定位文件夹）及右侧「本次产出」快捷区\n- 内置零依赖原生 Word (.docx)、Excel (.xlsx)、PDF 与 CSV 文档导出引擎\n- 新增群聊独立临时沙盒（@scratch），隔离临时辅助脚本，保持工作区整洁\n- 思考过程面板智能去重与 Markdown 排版，精简全站状态提示文案\n- 升级 Windows 原生无弹窗更新助手（原子握手 + SHA-256 校验）",
-    "releaseUrl":  "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.0",
-    "publishedAt":  "2026-12-14T12:45:48Z",
-    "assetSize":  131958513,
-    "tag":  "v1.2.0",
-    "sha256":  "afdc140054cd575f536a0c7777da50daa7a3cbf24a6776adb2864d3f957bec70",
-    "releaseName":  "FUN Chat v1.2.0"
+  "version": "1.2.1",
+  "tag": "v1.2.1",
+  "releaseName": "FUN Chat v1.2.1",
+  "assetName": "FUN-Chat-Setup-1.2.1.exe",
+  "assetSize": 131966734,
+  "sha256": "766ed6c6dc49f48b6de664b16dfa8e3804b2415b70ebfbd1772a8ab5eddf6e0f",
+  "downloadUrl": "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.2.1/FUN-Chat-Setup-1.2.1.exe",
+  "directUrls": [],
+  "releaseUrl": "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.1",
+  "publishedAt": "2026-12-14T14:48:20Z",
+  "notes": "### 新增功能\n- 本轮文件更改审阅条与完整对比弹窗：AI 修改文件后在其回复下方显示本轮改动汇总，支持逐行红绿对比、单文件/一键撤销与保留；发下一条消息自动收起\n- 管理员账户设置页：点击左下角管理员卡片直达设置 → 账户，支持自定义头像上传与修改管理员昵称\n- 分群草稿自动保存：切群或重启不丢字，侧边栏同步展示 [草稿] 提示\n- 窗口尺寸、位置、缩放比例、面板展开状态与上次群聊自动记忆\n- 长对话回到底部悬浮按钮与未读计数提醒\n\n### 优化与修复\n- 全局防误选文字与禁拖图片，仅聊天正文、代码块与输入框可选中\n- 屏蔽 F5 / Ctrl+R / 鼠标侧键误刷新与后退，右侧工作区在 AI 改文件后自动静默刷新\n- 浮层全面 Portal 化防裁切，全站弹层接入 LIFO Esc 栈逐层关闭并自动恢复输入焦点"
 }
