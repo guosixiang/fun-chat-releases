@@ -1,8 +1,8 @@
 <div align="center">
 
-# FUN Chat Desktop IDE
+# FUN Chat Desktop ADE
 
-**Local-First Multi-Agent Collaborative AI Coding Desktop Workspace**
+**Local-First Multi-Agent Agentic Development Environment (ADE)**
 
 **English** | [简体中文](#简体中文)
 
@@ -12,7 +12,7 @@
 
 ## English
 
-**FUN Chat Desktop IDE** combines a multi-agent AI group chat workspace with a permission-guarded local coding IDE (Windows desktop app powered by Electron, React, Fastify, and Node's built-in `node:sqlite`).
+**FUN Chat Desktop ADE** combines a multi-agent AI group chat workspace with a permission-guarded local Agentic Development Environment (Windows desktop app powered by Electron, React, Fastify, and Node's built-in `node:sqlite`).
 
 Orchestrate multiple AI models—such as an **Architect**, **Full-Stack Engineer**, **Code Reviewer**, and **QA/Creative Agent**—in the same group chat, bind any local project folder, assign granular per-agent workspace permissions, review and approve risky file/shell operations inline, rewind any file mutation in one click, and compact long conversations into persistent project memory.
 
@@ -228,9 +228,9 @@ ws.onmessage = (e) => {
 
 ## 简体中文
 
-> 本地优先的多智能体（Multi-Agent）协作 AI 编程桌面工作台 · Windows 桌面端（Electron + React + Fastify + Node 原生 SQLite）
+> 本地优先的多智能体协作开发环境（ADE · Agentic Development Environment）· Windows 桌面端（Electron + React + Fastify + Node 原生 SQLite）
 
-FUN Chat 将「多角色 AI 群聊协作」与「受控本地代码工作区 IDE」合二为一：你可以在同一个群聊里同时编排 **架构师、全栈工程师、代码评审官、测试/创意官** 等不同模型驱动的 AI 成员，为每个成员单独分配文件读写与终端权限，在透明的审批流、一键文件回滚与长记忆压缩机制下安全推进真实项目开发。
+FUN Chat 将「多角色 AI 群聊协作」与「受控本地智能体开发环境（ADE）」合二为一：你可以在同一个群聊里同时编排 **架构师、全栈工程师、代码评审官、测试/创意官** 等不同模型驱动的 AI 成员，为每个成员单独分配文件读写与终端权限，在透明的审批流、本轮文件更改审阅与长记忆压缩机制下安全推进项目开发与文档交付。
 
 ### 核心特性
 
