@@ -1,13 +1,13 @@
 {
-  "version": "1.2.1",
-  "tag": "v1.2.1",
-  "releaseName": "FUN Chat v1.2.1",
-  "assetName": "FUN-Chat-Setup-1.2.1.exe",
-  "assetSize": 131966734,
-  "sha256": "766ed6c6dc49f48b6de664b16dfa8e3804b2415b70ebfbd1772a8ab5eddf6e0f",
-  "downloadUrl": "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.2.1/FUN-Chat-Setup-1.2.1.exe",
+  "version": "1.2.2",
+  "tag": "v1.2.2",
+  "releaseName": "FUN Chat v1.2.2",
+  "assetName": "FUN-Chat-Setup-1.2.2.exe",
+  "assetSize": 131979110,
+  "sha256": "366bc2dfb3ff8ccac0b039d242b157cdaa12500bdf4ef54e5737bc094f20f6b7",
+  "downloadUrl": "https://github.com/guosixiang/fun-chat-releases/releases/download/v1.2.2/FUN-Chat-Setup-1.2.2.exe",
   "directUrls": [],
-  "releaseUrl": "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.1",
-  "publishedAt": "2026-12-14T14:48:20Z",
-  "notes": "### 新增功能\n- 本轮文件更改审阅条与完整对比弹窗：AI 修改文件后在其回复下方显示本轮改动汇总，支持逐行红绿对比、单文件/一键撤销与保留；发下一条消息自动收起\n- 管理员账户设置页：点击左下角管理员卡片直达设置 → 账户，支持自定义头像上传与修改管理员昵称\n- 分群草稿自动保存：切群或重启不丢字，侧边栏同步展示 [草稿] 提示\n- 窗口尺寸、位置、缩放比例、面板展开状态与上次群聊自动记忆\n- 长对话回到底部悬浮按钮与未读计数提醒\n\n### 优化与修复\n- 全局防误选文字与禁拖图片，仅聊天正文、代码块与输入框可选中\n- 屏蔽 F5 / Ctrl+R / 鼠标侧键误刷新与后退，右侧工作区在 AI 改文件后自动静默刷新\n- 浮层全面 Portal 化防裁切，全站弹层接入 LIFO Esc 栈逐层关闭并自动恢复输入焦点"
+  "releaseUrl": "https://github.com/guosixiang/fun-chat-releases/releases/tag/v1.2.2",
+  "publishedAt": "2026-12-15T10:13:23Z",
+  "notes": "### 新增功能\n- 多智能体「流水线接力」编排模式：支持在群聊配置中按角色编排步骤顺序与必交产物文档契约（如 docs/architecture.md、docs/review.md），默认逐步确认交接\n- 聊天流内「协作流水线」卡片：支持步骤条进度、产物文档预览、确认开工、退回修改、沿用旧版并继续、一键授权读取、有界自动推进与终止\n- 工作区级串行排班锁、跨重启断点恢复与 429 限流保队自动续跑，杜绝多成员抢答、互 @ 死循环与待办丢失\n- 品牌正式升级为 FUN Chat Desktop ADE（多智能体协作开发环境），统一窗口标题、托盘提示与设置说明\n\n### 优化与修复\n- 修复 Google / Antigravity CLI（agy）流式输出解析异常导致聊天框吐出原始 JSON 事件流的问题，恢复工具调用与推理用量正常显示\n- 新增流式协议帧防泄漏保护，避免底层调试事件误入聊天正文"
 }
